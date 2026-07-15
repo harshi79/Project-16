@@ -1,3 +1,4 @@
+# yorifederation
 """
 WebScrap — Scraper engine.
 Uses Selenium + headless Chromium to fully render any page (including SPAs).

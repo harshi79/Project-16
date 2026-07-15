@@ -1,3 +1,4 @@
+# yorifederation
 """
 WebScrap — UI helpers for Colab notebook.
 Theme-safe inline-styled HTML components (works in both dark/light mode).

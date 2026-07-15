@@ -1,3 +1,4 @@
+# yorifederation
 """WebScrap — Full-page web scraper for Google Colab."""
 
 from .config import DEFAULT_TIMEOUT, DEFAULT_WAIT_AFTER_LOAD, DEFAULT_OUTPUT_DIR, USER_AGENT
