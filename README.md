@@ -68,6 +68,9 @@ Open notebook in Google Colab, run all cells, and capture the full rendered HTML
 
 WebScrap is a **full-page web scraper** for Google Colab that uses Selenium with headless Chromium to render any webpage — including JavaScript-heavy single-page applications — and capture the complete HTML after all dynamic content has loaded.
 
+> [!TIP]
+> **New here?** Click **Open in Colab**, run the cells from top to bottom, paste a URL, and download the generated HTML when the scrape finishes.
+
 > [!NOTE]
 > **Why Selenium + Chromium?** Unlike `requests` or `urllib`, Selenium runs a real browser. This means JavaScript frameworks (React, Vue, Angular, Next.js, Nuxt) execute fully before the HTML is captured. You get what the user sees, not what the server initially sends.
 
@@ -435,4 +438,4 @@ Free to use, modify, and distribute — see the [LICENSE](LICENSE) file for deta
 
 ## Maintainer
 
-Maintained by [harshi79](https://github.com/harshi79).
+Maintained by **//yorifederation** · [GitHub](https://github.com/harshi79)
