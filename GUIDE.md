@@ -95,7 +95,7 @@ This is why WebScrap works on Next.js, React, Vue, and other frameworks that bui
 
 1. **Click this link** (or the "Open in Colab" button in the README):
 
-   👉 [Open WebScrap in Google Colab](https://colab.research.google.com/github/Shineii86/WebScrap/blob/main/notebook/WebScrap.ipynb)
+   👉 [Open WebScrap in Google Colab](https://colab.research.google.com/github/harshi79/project-16/blob/main/notebook/WebScrap.ipynb)
 
 2. **Sign in** with your Google account if prompted.
 
@@ -478,9 +478,6 @@ This project is licensed under the [MIT License](LICENSE).
 
 <div align="center">
 
-**Made with 🕷️ by [Shinei Nouzen](https://github.com/Shineii86)**
-
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shineii86/WebScrap)
-[![Telegram](https://img.shields.io/badge/-Telegram-2CA5E0?style=for-the-badge&logo=Telegram&logoColor=white)](https://telegram.me/Shineii86)
+**Maintained by [harshi79](https://github.com/harshi79)**
 
 </div>

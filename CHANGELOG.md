@@ -60,7 +60,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [1.0.2] - 2026-05-17
 
 ### Changed
-- README footer: added AniPay banner, Telegram/Instagram/Gmail badges, copyright notice
+- README footer: refreshed project attribution and copyright notice
 - CONTRIBUTING.md: added commit message conventions, code style guidelines, testing section
 - SECURITY.md: added supported versions table, response timeline, scope details
 

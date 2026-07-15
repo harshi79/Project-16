@@ -4,16 +4,16 @@
 
 <br/>
 
-[![Open in Colab](https://img.shields.io/badge/Google-Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)](https://colab.research.google.com/github/Shineii86/WebScrap/blob/main/notebook/WebScrap.ipynb)
+[![Open in Colab](https://img.shields.io/badge/Google-Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)](https://colab.research.google.com/github/harshi79/project-16/blob/main/notebook/WebScrap.ipynb)
 [![Docs](https://img.shields.io/badge/DOCS-GUIDE-2563eb?style=for-the-badge)](GUIDE.md)
 
 <br/>
 
-[![GitHub stars](https://img.shields.io/github/stars/Shineii86/WebScrap?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shineii86/WebScrap/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/Shineii86/WebScrap?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shineii86/WebScrap/network/members)
-[![GitHub issues](https://img.shields.io/github/issues/Shineii86/WebScrap?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shineii86/WebScrap/issues)
-[![GitHub last commit](https://img.shields.io/github/last-commit/Shineii86/WebScrap?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shineii86/WebScrap/commits/main)
-[![GitHub repo size](https://img.shields.io/github/repo-size/Shineii86/WebScrap?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shineii86/WebScrap)
+[![GitHub stars](https://img.shields.io/github/stars/harshi79/project-16?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshi79/project-16/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/harshi79/project-16?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshi79/project-16/network/members)
+[![GitHub issues](https://img.shields.io/github/issues/harshi79/project-16?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshi79/project-16/issues)
+[![GitHub last commit](https://img.shields.io/github/last-commit/harshi79/project-16?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshi79/project-16/commits/main)
+[![GitHub repo size](https://img.shields.io/github/repo-size/harshi79/project-16?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshi79/project-16)
 
 <br/>
 
@@ -169,7 +169,7 @@ flowchart TD
 
 <div align="center">
 
-[![Open in Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)](https://colab.research.google.com/github/Shineii86/WebScrap/blob/main/notebook/WebScrap.ipynb)
+[![Open in Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)](https://colab.research.google.com/github/harshi79/project-16/blob/main/notebook/WebScrap.ipynb)
 
 </div>
 
@@ -399,19 +399,19 @@ Contributions are welcome!
 <td width="33%" align="center">
 
 ### 🐛 Report Bugs
-[Open an Issue](https://github.com/Shineii86/WebScrap/issues)
+[Open an Issue](https://github.com/harshi79/project-16/issues)
 
 </td>
 <td width="33%" align="center">
 
 ### 💡 Suggest Features
-[Start a Discussion](https://github.com/Shineii86/WebScrap/issues)
+[Start a Discussion](https://github.com/harshi79/project-16/issues)
 
 </td>
 <td width="33%" align="center">
 
 ### 🔀 Submit PRs
-[Fork & Submit](https://github.com/Shineii86/WebScrap/fork)
+[Fork & Submit](https://github.com/harshi79/project-16/fork)
 
 </td>
 </tr>
@@ -433,23 +433,6 @@ Free to use, modify, and distribute — see the [LICENSE](LICENSE) file for deta
 
 ---
 
-## 💕 Loved My Work?
-🚨 [Follow me on GitHub](https://github.com/Shineii86)
+## Maintainer
 
-⭐ [Give a star to this project](https://github.com/Shineii86/WebScrap)
-
-<div align="center">
-  
-<a href="https://github.com/Shineii86/WebScrap">
-<img src="https://github.com/Shineii86/AniPay/blob/main/Source/Banner6.png" alt="Banner">
-</a>
-
-<i>~ For inquiries or collaborations</i>
-     
-[![Telegram Badge](https://img.shields.io/badge/-Telegram-2CA5E0?style=for-the-badge&logo=Telegram&logoColor=white)](https://telegram.me/Shineii86 "Contact on Telegram")
-[![Instagram Badge](https://img.shields.io/badge/-Instagram-C13584?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/ikx7.a "Follow on Instagram")
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=Gmail&logoColor=white)](mailto:ikx7a@hotmail.com "Send an Email")
-
-<sup><b>Copyright © <a href="https://telegram.me/Shineii86">Shinei Nouzen</a> All Rights Reserved</b></sup>
-
-</div>
+Maintained by [harshi79](https://github.com/harshi79).

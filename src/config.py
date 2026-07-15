@@ -27,7 +27,7 @@ CHROME_OPTIONS = [
 # ── Output ──
 DEFAULT_OUTPUT_DIR = "/content/webscrap_output"
 
-# ── UI Theme (matches ZImageUpscaler style) ──
+# ── UI Theme ──
 BG_CARD = "#f4f5f7"
 BG_INNER = "#ffffff"
 BORDER = "#dde1e8"

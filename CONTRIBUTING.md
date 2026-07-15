@@ -7,14 +7,14 @@ Thank you for your interest in contributing!
 ## Ways to Contribute
 
 ### 🐛 Report Bugs
-[Open an Issue](https://github.com/Shineii86/WebScrap/issues) with steps to reproduce, expected vs actual behavior, and your environment.
+[Open an Issue](https://github.com/harshi79/project-16/issues) with steps to reproduce, expected vs actual behavior, and your environment.
 
 ### 💡 Suggest Features
-[Start a Discussion](https://github.com/Shineii86/WebScrap/issues) with what problem it solves and how it should work.
+[Start a Discussion](https://github.com/harshi79/project-16/issues) with what problem it solves and how it should work.
 
 ### 🔀 Submit Code
 1. **Fork** the repository
-2. **Clone**: `git clone https://github.com/YOUR_USERNAME/WebScrap.git`
+2. **Clone**: `git clone https://github.com/YOUR_USERNAME/project-16.git`
 3. **Branch**: `git checkout -b feature/your-feature`
 4. **Make changes** and test in Colab
 5. **Commit**: `git commit -m "feat: description"`
@@ -25,8 +25,8 @@ Thank you for your interest in contributing!
 ## Development Setup
 
 ```bash
-git clone https://github.com/Shineii86/WebScrap.git
-cd WebScrap
+git clone https://github.com/harshi79/project-16.git
+cd project-16
 pip install -r requirements.txt
 ```
 
